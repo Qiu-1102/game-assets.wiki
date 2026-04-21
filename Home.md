@@ -14,13 +14,13 @@ They would like fast, colourful games to spend some time on.
 ## Requirements
 
 - Lid
-    - 
-    - Spec2
-    - Spec3
+    - Semi-ellipse
+    - Some lines outline beauty
+    - red， gold
 - Base
-    - Spec1
-    - Spec2
-    - Spec3
+    - Rectangle
+    - gold
+    - Smooth
 - color
     - green
     - brown
