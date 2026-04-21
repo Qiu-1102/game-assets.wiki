@@ -22,9 +22,9 @@ They would like fast, colourful games to spend some time on.
     - Spec2
     - Spec3
 - color
-    - Spec1
-    - Spec2
-    - Spec3
+    - green
+    - brown
+    - gold
 
 
 ## Implications
